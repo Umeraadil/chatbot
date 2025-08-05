@@ -1,0 +1,80 @@
+What is RAM? RAM stands for Random Access Memory and it's used to store data temporarily.
+What is an operating system? An OS manages computer hardware and software.
+Define CPU. CPU is the central processing unit of the computer.
+How does the internet work? The internet is a global network that connects computers.
+What is Python? Python is a popular high-level programming language.
+What is a computer? A computer is an electronic device that processes data to perform tasks and solve problems.
+What are the basic parts of a computer? The basic parts include the monitor, CPU, keyboard, mouse, and storage.
+What is the CPU? The CPU, or Central Processing Unit, is the brain of the computer that processes instructions.
+What is input and output in computers? Input is data given to a computer (like from a keyboard), and output is the result (like what's shown on a screen).
+What is software? Software is a collection of instructions that tell the computer how to work.
+What is hardware? Hardware is the physical components of a computer, like the monitor, keyboard, and motherboard.
+What is an operating system? An operating system is software that manages the hardware and software of a computer.
+What is memory in computers? Memory refers to components that store data temporarily (RAM) or permanently (hard drives).
+What is a file? A file is a collection of data or information stored on a computer with a unique name.
+What is a folder? A folder is a digital container used to organize files on a computer.
+What is a word processor? A word processor is a software application used for creating, editing, and formatting text documents.
+Give examples of word processors. Common word processors include Microsoft Word, Google Docs, and LibreOffice Writer.
+What is Microsoft Word? Microsoft Word is a word processing software developed by Microsoft for creating documents.
+What can I do with a word processor? You can write, edit, format text, insert images, tables, and print documents.
+What is formatting text? Formatting text means changing its appearance — like bold, italic, font size, or color.
+How do I save a document? You can save a document by clicking File > Save or pressing Ctrl+S.
+What is the default file extension in Word? The default file extension is .docx for Microsoft Word.
+How do I make text bold in Word? Select the text and press Ctrl+B or click the Bold button on the toolbar.
+How do I insert a picture in a document? Use the Insert tab and choose "Picture" to insert an image from your computer.
+How do I check spelling in Word? Word automatically checks spelling, or you can run it manually using the Review tab > Spelling & Grammar.
+What is document formatting? Document formatting is the process of arranging and styling text to improve readability and appearance.
+How do I change font in Word? Select the text, go to the Home tab, and choose a different font from the font dropdown.
+How do I set line spacing? Go to the Home tab > Line and Paragraph Spacing and choose the spacing you want.
+How do I adjust margins? Click on the Layout tab > Margins to choose or customize margin sizes.
+What is alignment in Word? Alignment refers to how text is positioned — left, right, center, or justified.
+How do I create bullet points? Use the Bullets button on the Home tab to turn selected text into a bulleted list.
+How do I add a page border? Go to the Design tab > Page Borders and choose a style and width.
+How do I add a watermark? Use Design tab > Watermark to insert a predefined or custom watermark.
+How do I change page color? In the Design tab, click Page Color and choose a background color.
+How do I insert headers and footers? Use the Insert tab > Header or Footer to add content at the top or bottom of pages.
+How do I create a cover page? Go to the Insert tab > Cover Page and select a template.
+What is page orientation? Page orientation determines whether the page is portrait (vertical) or landscape (horizontal). Change it via Layout > Orientation.
+How do I insert a table of contents? Go to References tab > Table of Contents and choose a style.
+What is a section break? A section break lets you apply different formatting to parts of the same document. Insert via Layout > Breaks > Section Breaks.
+How do I create columns? Use Layout > Columns to split text into two or more columns.
+How do I insert a table? Go to Insert > Table and drag to select the number of rows and columns.
+How do I use styles? Styles are predefined text formats in the Home tab that ensure consistent formatting across the document.
+How do I add citations in Word? Use References tab > Insert Citation to add references to your sources.
+How do I manage a bibliography? After adding citations, click References > Bibliography to insert a formatted reference list.
+What is a footnote? A footnote adds a comment or citation at the bottom of the page. Insert it via References > Insert Footnote.
+How do I insert endnotes? Use References > Insert Endnote to add notes at the end of the document.
+What citation styles are available in Word? Word supports APA, MLA, Chicago, and other citation styles under the References tab.
+How do I check spelling and grammar in Word? Go to the Review tab > Spelling & Grammar to find and correct mistakes.
+What is the Track Changes feature? Track Changes shows edits made to a document, useful for reviewing. Enable it in the Review tab.
+How do I add a comment? Select text and click Review > New Comment to add feedback or notes.
+How do I accept or reject changes? Use the Review tab’s Accept/Reject buttons to manage suggested edits.
+Can multiple people edit a Word document? Yes, Word allows real-time collaboration via OneDrive or SharePoint.
+What is the Excel interface? The Excel interface includes the Ribbon, formula bar, worksheet area, columns, rows, and cells.
+What is a workbook in Excel? A workbook is an Excel file that contains one or more worksheets.
+What is a worksheet? A worksheet is a single spreadsheet within a workbook, made up of rows and columns.
+What is the Ribbon in Excel? The Ribbon is the toolbar at the top of Excel that contains commands organized into tabs like Home, Insert, and Data.
+How do I use filters in Excel? Go to the Data tab and click Filter to add dropdown filters to your data columns.
+What is the formula bar used for? The formula bar displays the contents of the currently selected cell and lets you edit formulas and text.
+How do I format numbers in Excel? Select the cells, right-click, choose Format Cells, and pick the number format you want.
+How do I change cell color? Use the Fill Color button in the Home tab to change the background color of a cell.
+What is cell alignment? Cell alignment determines how text or numbers are positioned in the cell — left, center, right, top, or bottom.
+How do I merge cells? Select the cells you want to merge and click Merge & Center on the Home tab.
+How do I wrap text in a cell? Select the cell and click Wrap Text on the Home tab to keep all content visible.
+How do I sort data in Excel? Select your data and go to the Data tab > Sort to arrange it by values in a column.
+What is data validation in Excel? Data validation restricts what can be entered in a cell — such as numbers only, dropdown lists, or date ranges.
+How do I create a dropdown list? Use Data tab > Data Validation > Allow: List, and enter the items separated by commas.
+What is freeze panes? Freeze Panes keeps rows or columns visible while scrolling. Find it under View > Freeze Panes.
+How do I remove duplicates? Go to the Data tab and click Remove Duplicates to delete repeated values.
+What is a function in Excel? A function is a built-in formula that performs calculations using specific syntax and arguments.
+How do I use the SUM function? Type =SUM(range) to add numbers in a selected range of cells.
+What does AVERAGE do in Excel? AVERAGE returns the mean of the selected numbers: =AVERAGE(range).
+What is the IF function? IF checks a condition and returns one value if true and another if false: =IF(A1>10,"Yes","No").
+What is VLOOKUP used for? VLOOKUP searches a table for a value in the first column and returns a value in the same row.
+What is the difference between VLOOKUP and XLOOKUP? XLOOKUP is more flexible and can search both vertically and horizontally without needing sorted data.
+What types of charts can Excel create? Excel can create bar charts, pie charts, line graphs, scatter plots, and more.
+How do I create a chart in Excel? Select your data, go to the Insert tab, and choose the chart type you want.
+What is a PivotTable? A PivotTable is a tool in Excel for summarizing large datasets by grouping and aggregating values.
+What is a dashboard in Excel? A dashboard is a visual summary of data using charts, tables, and KPIs in one worksheet.
+How do I update a chart with new data? Click the chart, then drag the selection area or use the Select Data option to update the source.
+How can I make an interactive dashboard? Use slicers, drop-down lists, and PivotCharts to let users filter and explore data dynamically.
